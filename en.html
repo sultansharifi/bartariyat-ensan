@@ -178,7 +178,7 @@ button,select{font:inherit;color:inherit}
 <body>
 <div class="wrap" dir="ltr" lang="en">
   <header>
-    <div class="brand"><h1 id="lessonTitle">The Superiority of Man</h1><nav class="lessons" aria-label="Lessons"><button class="lsn" data-l="0" aria-current="page">Lesson One</button><button class="lsn" data-l="1">Lesson Two</button><button class="lsn" data-l="2">Lesson Three</button></nav></div>
+    <div class="brand"><h1 id="lessonTitle">The Superiority of Man</h1><nav class="lessons" aria-label="Lessons"><button class="lsn" data-l="0" aria-current="page">Lesson One</button><button class="lsn" data-l="1">Lesson Two</button><button class="lsn" data-l="2">Lesson Three</button><button class="lsn" data-l="3">Lesson Four</button></nav></div>
     <div class="tools">
       <button class="btn" id="playBtn" aria-pressed="false">▶ Autoplay</button>
       <button class="btn" id="notesBtn" aria-pressed="false">Teacher notes</button>
@@ -361,7 +361,49 @@ const LESSON3=[
 const L3W={n:"3",q:"?",heart:"Heart",good:"Good",evil:"Evil",fix:"Soundness",corrupt:"Corruption",ear:"Ear",eye:"Eye",nose:"Nose",tongue:"Tongue",hand:"Hand",foot:"Foot",hands:"Hands",feet:"Feet",pct:n=>n+"%"};
 const NAMES3={lesson3:"Lesson Three (stars and questions)",socialunrest:"Social unrest",desires:"Corrupt desires",beast:"Worse than predators",exploit:"Exploitation",fallen:"Killing of fellow humans",towersciv:"Claimants of civilization",earglobe:"Every corner of the world",smartbrain:"Intelligence and knowledge",puppet:"Driven to act",roots:"Sources of misery",brotherhood:"Brotherhood and equality",searchpaths:"Searching for the ways",school:"School",graduates:"Graduates",curriculum:"Curriculum",cleanse:"Never again wrongdoers",percent:"Eighty to one hundred percent",inspiration:"Angelic inspiration",whispers:"Strangling the whispers",chaos:"Social turmoil",paths:"Always sound",xray:"What in the body",steering:"The body's steering wheel",hadith:"The noble hadith",mudgha:"A piece of flesh",bodylight:"The whole body sound",bodydark:"The whole body corrupt",heartreveal:"It is the heart",heartquestion:"Soundness and corruption of the heart",heartbodylink:"Body and heart",innerheart:"Meaning of the heart",blood:"Blood and heart",twohearts:"Two hearts",ecg:"Healthy heart tissue",sickheart:"In their hearts is a disease",deathq:"Why called dead",senses:"The five senses",organs:"Sense organs",stillbody:"Complete but still",sensesoff:"The senses go out",soulleaves:"What is missing"};
 
-const LESSONS=[{name:"Lesson One",title:"The Superiority of Man",key:"superiority-of-man-en-v1",slides:LESSON1},{name:"Lesson Two",title:"General Questions (continued)",key:"superiority-of-man-en-v1-lesson2",slides:LESSON2},{name:"Lesson Three",title:"General Questions (continued)",key:"superiority-of-man-en-v1-lesson3",slides:LESSON3}];
+/* Lesson 4 text: translated from book pages 12 to 14. */
+const LESSON4=[
+ {segs:[S("hdr","Lesson Four","lesson4"),S("h","A Temporary Program","lesson4",1)]},
+ {segs:[S("ar","أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيم","shield"),S("ar","بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم","rosette",1),
+        S("p","In the name of God, the Guide, the Bestower: make the paths easy for me, and for all.","easypath",1)]},
+ {segs:[S("ar","﴿الْحَمْدُ لِلَّهِ الَّذِي هَدَانَا لِهَـٰذَا وَمَا كُنَّا لِنَهْتَدِيَ لَوْلاَ أَنْ هَدَانَا اللَّهُ﴾⁴","verse")]},
+ {segs:[S("p","Translation: Praise and glory be to God, who guided us,","praise"),
+        S("p","and had He, exalted be His majesty, not shown us the way, we would never have found the way.","lost")]},
+ {segs:[S("p","In the eyes of noble, faithful young people, the world, from the start of religious responsibility to the end of life, is a small house of testing,","examhall"),
+        S("p","and a person is mostly counted as playing a role in it.","actor"),
+        S("p","Indeed, each individual must play out the busy film of his life through the stages of childhood, youth and old age,","filmlife"),
+        S("p","bound to the times of night and day, the four seasons, and many different places;","timeplace"),
+        S("p","and a Muslim must surely fill the pages of his life by choosing a direction toward one of two sides (the Maker, exalted be His majesty, or the made).","twodirections")]},
+ {segs:[S("p","It must be known that, willingly or unwillingly, in the midst of","willy"),
+        S("p","states of health and sickness, wealth and poverty, power and weakness, sorrow and joy, having a home and homelessness, freedom and imprisonment,","opposites"),
+        S("p","and other events like these, come upon the fortunate and the wretched alike, and pass.","passing")]},
+ {segs:[S("p","The first guide through these stages is to know the knowledge of livelihood well","livelihood"),
+        S("p","and to put the knowledge of the Return (the Hereafter) into good practice, and that is all.","hereafter")]},
+ {segs:[S("p","Here, good people are those who do not harm the lives of others for their own comfort,","noharm"),
+        S("p","and better than them are the honourable ones who, for the welfare of the public, strive effectively with financial, physical and spoken service, as far as they can and even beyond it.","serve")]},
+ {segs:[S("p","Better than both of these classes are those who, only by the power of complete faith, to gain the pleasure of God, exalted be His majesty, and to raise high the Word of God,","faithtop"),
+        S("p","for the peace of God's creation and the raising of its many levels, scientific, economic, social, political and cultural,","levels"),
+        S("p","make persistent efforts and sacrifices, with all their wisdom, higher than their capacity.","beyond"),
+        S("p","Because the Muslim community has fallen far behind in every respect.","behind")]},
+ {segs:[S("p","Yes! Their unsuccessful are successful,","fallrise"),
+        S("p","and their successful are the chosen ones of the Lord of lords.","chosen")]},
+ {segs:[S("p","The untouched Quran school of Islam","quranschool"),
+        S("p","takes responsibility for bringing those who long for it to this highest social goal (the well-being of humanity and Islamic life),","goal"),
+        S("p","with the help of God, exalted be His greatness, and the cooperation of pure-hearted friends,","helpers"),
+        S("p","and hereby declares its readiness, without the slightest material consideration.","selfless"),
+        S("ar","بِمَنِّهِ وَ فَضلِهِ الکَرِیم","grace",1)]},
+ {segs:[S("p","After studying the program, he said:","reader"),
+        S("p","By God, it has been designed so completely and so universally","globalplan"),
+        S("p","that not one of the children of humankind will remain,","allpeople"),
+        S("p","except that he finds Islam with this breadth of vision and turns away from it.","deviate")]}
+];
+const L4W={n:"4",maker:"Maker",made:"Made",child:"Childhood",young:"Youth",old:"Old age",day:"Day",night:"Night",
+ pairs:[["Health","Sickness"],["Wealth","Poverty"],["Power","Weakness"],["Joy","Sorrow"],["Home","Homelessness"],["Freedom","Imprisonment"]],
+ happy:"Fortunate",wretched:"Wretched",maash:"Livelihood",maad:"The Return",good:"Good",better:"Better",best:"Better than both",mali:"Financial",jani:"Physical",zabani:"Spoken",
+ fields:["Scientific","Economic","Social","Political","Cultural"],capacity:"Capacity",yes:"Yes!",goal1:"Well-being of humanity",goal2:"Islamic life"};
+const NAMES4={lesson4:"Lesson Four (stars and hourglass)",easypath:"Paths made easy",examhall:"House of testing",actor:"Playing a role",filmlife:"Film of life",timeplace:"Times and places",twodirections:"Maker or made",willy:"Willingly or unwillingly",opposites:"Pairs of states",passing:"Fortunate and wretched",livelihood:"Knowledge of livelihood",hereafter:"Knowledge of the Return",noharm:"Good people",serve:"Financial, physical, spoken service",faithtop:"Better than both classes",levels:"Raising the levels",beyond:"Beyond capacity",behind:"Fallen behind",fallrise:"Unsuccessful made successful",chosen:"The chosen ones",quranschool:"The Quran school",goal:"The highest goal",helpers:"Pure-hearted friends",selfless:"No material consideration",grace:"By His grace",reader:"Studying the program",globalplan:"Universal design",allpeople:"Children of humankind",deviate:"Breadth of vision and turning away"};
+
+const LESSONS=[{name:"Lesson One",title:"The Superiority of Man",key:"superiority-of-man-en-v1",slides:LESSON1},{name:"Lesson Two",title:"General Questions (continued)",key:"superiority-of-man-en-v1-lesson2",slides:LESSON2},{name:"Lesson Three",title:"General Questions (continued)",key:"superiority-of-man-en-v1-lesson3",slides:LESSON3},{name:"Lesson Four",title:"A Temporary Program",key:"superiority-of-man-en-v1-lesson4",slides:LESSON4}];
 let L=0, KEY=LESSONS[0].key, DEFAULT=LESSON1;
 
 const NAMES={shield:"Refuge (shield)",rosette:"Rings of light",verse:"Path to the light",praise:"Hands of praise",lost:"Lost in a maze",highway:"Straight highway",book:"Open book",brainstorm:"Storm of the mind",rise:"Rise graph (age of faith)",scatter:"Decline graph",bulb:"Good thought",bookstack:"Long and wide books",pea:"Behind the black pea",alley:"Side alley",heal:"Healing of pains",squeeze:"Narrowing time",bookaway:"Book taken away",question:"Question",check:"The answer is yes",six:"Six chapters",kernel:"The essence",grid49:"Forty-nine questions",offer:"Offering",title:"Star and man",landsea:"Sea and land",brainq:"Brain and question",brainreach:"Brain and things",scale:"Elephant and man on a scale",invent:"Inventions",elephant:"The great elephant",grab:"Whatever he finds",trust:"Lawful and unlawful",upright:"Upright body",animal:"Horizontal creatures",globe:"Creatures of the planet",bestform:"The finest form",plain:"Plain"};
@@ -400,7 +442,7 @@ const EV={
 const KIND={up:"Age of faith",peak:"Peak",down:"Decline",ex:"Exception",mind:"Intellectual growth"};
 const cr=pts=>{let d=`M${pts[0][0]} ${pts[0][1]}`;for(let k=0;k<pts.length-1;k++){const p0=pts[k-1]||pts[k],p1=pts[k],p2=pts[k+1],p3=pts[k+2]||p2;d+=` C${(p1[0]+(p2[0]-p0[0])/6).toFixed(1)} ${(p1[1]+(p2[1]-p0[1])/6).toFixed(1)} ${(p2[0]-(p3[0]-p1[0])/6).toFixed(1)} ${(p2[1]-(p3[1]-p1[1])/6).toFixed(1)} ${p2[0]} ${p2[1]}`;}return d;};
 const dot=(id,x,y,cls,dl)=>`<g class="ev pop" data-ev="${id}" tabindex="0" role="button" aria-label="${esc(EV[id].t)}" style="--d:${dl}s"><title>${esc(EV[id].t)}</title><circle cx="${x}" cy="${y}" r="16" fill="transparent"/><circle cx="${x}" cy="${y}" r="7.5" class="${cls}" stroke="var(--paper)" stroke-width="2.5"/></g>`;
-Object.assign(NAMES,NAMES2,NAMES3);
+Object.assign(NAMES,NAMES2,NAMES3,NAMES4);
 const SC={
  shield:()=>`<path d="M200 46 L282 78 V150 Q282 222 200 262 Q118 222 118 150 V78 Z" class="fs pop"/>${P("M200 46 L282 78 V150 Q282 222 200 262 Q118 222 118 150 V78 Z","g")}
   ${P("M200 110 V200 M160 150 H240","l",.8)}
@@ -1856,6 +1898,395 @@ S.soulleaves=el=>{const A=stage(el,{cam:[0,3,9],look:[0,1.6,0]}),{T,sc,M,C}=A; L
   A.on(t=>{const c=L2.ph(t,8), r=A.ease(c,1,3.5), g=A.ease(c,1,1.5); orb.position.set(0,.6+r*4.8,z0); orb.scale.setScalar(1.001-r*.5); orb.visible=c<6.5; beam.material.opacity=.1*Math.sin(Math.min(1,c/6)*Math.PI);
     mt.emissiveIntensity=.3*(1-g); mt.color.copy(ink).lerp(C.mut,g);
     for(let k=0;k<80;k++){const u=k/80; trail.a[k*3]=Math.sin(k*1.7+t)*.15*u; trail.a[k*3+1]=.6+r*4.8*(1-u*.5); trail.a[k*3+2]=z0+Math.cos(k*1.7+t)*.15*u;} trail.up(); trail.m.material.opacity=c<6.5?.7*r:0;});
+  return A.go();};
+
+
+/* ===================== Lesson 4 scenes ===================== */
+const W4=(typeof L4W!=="undefined")?L4W:{};
+const L4={
+ hourglass(A,s=1){const {T,M,C}=A,g=new T.Group();
+  const glass=new T.MeshStandardMaterial({color:C.ink,transparent:true,opacity:.16,roughness:.1,metalness:.3,depthWrite:false,side:T.DoubleSide});
+  const top=new T.Mesh(new T.ConeGeometry(.5,.75,32,1,true),glass); top.rotation.x=Math.PI; top.position.y=.375;
+  const bot=new T.Mesh(new T.ConeGeometry(.5,.75,32,1,true),glass); bot.position.y=-.375; g.add(top,bot);
+  [.78,-.78].forEach(y=>{const p=new T.Mesh(new T.CylinderGeometry(.64,.64,.07,32),M.gold); p.position.y=y; g.add(p);});
+  for(let k=0;k<3;k++){const a=k/3*Math.PI*2,r=new T.Mesh(new T.CylinderGeometry(.03,.03,1.56,8),M.gold); r.position.set(Math.cos(a)*.58,0,Math.sin(a)*.58); g.add(r);}
+  const sm=new T.MeshStandardMaterial({color:C.gold,emissive:C.gold,emissiveIntensity:.5,roughness:.6});
+  const st=new T.Mesh(new T.ConeGeometry(.4,.6,32),sm); st.rotation.x=Math.PI;
+  const sb=new T.Mesh(new T.ConeGeometry(.44,.5,32),sm);
+  const stream=new T.Mesh(new T.CylinderGeometry(.015,.015,.75,6),M.glow(C.gold,.9)); stream.position.y=-.375;
+  g.add(st,sb,stream);
+  g.userData.set=f=>{const a=Math.max(.001,1-f), b=Math.max(.001,f); st.scale.setScalar(a); st.position.y=.04+.3*a; sb.scale.setScalar(b); sb.position.y=-.74+.25*b; stream.visible=f<.97;};
+  g.scale.setScalar(s); return g;},
+ walk(m,t,sp=6){const an=Math.PI/2-.18; m.userData.armL.rotation.z=an+Math.sin(t*sp)*.2; m.userData.armR.rotation.z=-an+Math.sin(t*sp)*.2;},
+ dim(T,C,ei=.04){return new T.MeshStandardMaterial({color:C.mut.clone(),roughness:.7,emissive:C.mut.clone(),emissiveIntensity:ei});},
+ goldM(T,C,ei=.3){return new T.MeshStandardMaterial({color:C.gold.clone(),metalness:.6,roughness:.3,emissive:C.gold.clone(),emissiveIntensity:ei});},
+ beam(A,x,z,r=.9,h=6,op=0){const {T,C}=A,b=new T.Mesh(new T.CylinderGeometry(r*.35,r,h,32,1,true),new T.MeshBasicMaterial({color:C.gold,transparent:true,opacity:op,side:T.DoubleSide,depthWrite:false,blending:T.AdditiveBlending})); b.position.set(x,h/2,z); A.sc.add(b); return b;},
+ globe(A,r=2){const {T,M,C}=A,g=new T.Group(); g.add(new T.Mesh(new T.SphereGeometry(r,48,32),new T.MeshStandardMaterial({color:C.sea,roughness:.5,metalness:.2,emissive:C.sea,emissiveIntensity:.25})));
+   g.add(new T.LineSegments(new T.WireframeGeometry(new T.SphereGeometry(r*1.005,24,16)),M.line(C.gold,.16))); return g;},
+ fib(n){const out=[],ga=Math.PI*(3-Math.sqrt(5)); for(let k=0;k<n;k++){const y=1-2*(k+.5)/n,r=Math.sqrt(1-y*y),a=k*ga; out.push(new THREE.Vector3(Math.cos(a)*r,y,Math.sin(a)*r));} return out;}
+};
+
+/* درس چهارم: four stars, the ring locks, an hourglass runs (a temporary program) */
+S.lesson4=el=>{const A=stage(el,{cam:[0,1.8,10],look:[0,1.8,0],sway:.25}),{T,sc,M,C}=A;
+  const g=new T.Group(); g.position.y=1.8; sc.add(g);
+  const stars=[2.55,2,1.5,1.05].map((r,k)=>{const s=A.star(r,.05-k*.005,k%2?M.ember:M.gold); s.position.z=-.25*k-.3; g.add(s); return s;});
+  const rp=A.ringPieces(3.1,12,.05,M.gold); g.add(rp);
+  const glow=new T.Mesh(new T.CircleGeometry(1.1,48),M.glow(C.ember,.18)); glow.position.z=-1.3; g.add(glow);
+  const hg=L4.hourglass(A,.62); hg.position.set(0,-.45,.4); g.add(hg);
+  const big=A.label(W4.n,[0,2.85,0],"big");
+  const qs=[...Array(8)].map(()=>{const o=A.orb(.08,C.gold,3); g.add(o); return o;});
+  A.on(t=>{stars.forEach((s,k)=>{s.rotation.z=(k%2?-1:1)*t*(.1+k*.04); s.scale.setScalar(.001+A.ease(t,k*.22,1.3));});
+    rp.rotation.z=-t*.08; rp.children.forEach((p,k)=>{const f=A.ease(t,.3+k*.06,1.2); p.position.copy(p.userData.from).multiplyScalar(1-f); p.rotation.x=p.userData.spin*(1-f); p.rotation.z=p.userData.a;});
+    big.op=A.ease(t,.8,1); hg.userData.set(L2.ph(t,7)/7); hg.rotation.y=t*.3; hg.scale.setScalar(.001+.62*A.ease(t,.6,1));
+    qs.forEach((o,k)=>{const a=k/8*Math.PI*2+t*.35; o.position.set(Math.cos(a)*2.2,Math.sin(a)*1.3,Math.sin(a)*1.1); o.scale.setScalar(.001+A.ease(t,1.4+k*.08,.6));});
+    g.rotation.y=Math.sin(t*.3)*.25;});
+  return A.go();};
+
+/* به نام خداوند هادی ... اسهل السبل: a crooked, broken path straightens and smooths under the light */
+S.easypath=el=>{const A=stage(el,{cam:[0,4.2,10.5],look:[0,.8,-1]}),{T,sc,M,C}=A; L2.floor(A,4.6);
+  const N=36, tiles=[...Array(N)].map((_,k)=>{const m=new T.Mesh(new T.BoxGeometry(.6,.06,.3),k%2?M.gold:M.ember); sc.add(m); return m;}), rnd=tiles.map(()=>Math.random()-.5);
+  const walker=A.human(L2.skin(T,C,.25)); walker.scale.setScalar(.3); sc.add(walker);
+  const lamp=A.orb(.25,C.gold,3.2); lamp.position.set(0,3.4,-6.5); sc.add(lamp);
+  const P=(u,a)=>[Math.sin(u*12)*a, .05+Math.abs(Math.sin(u*23))*a*.35, 3-9.5*u];
+  A.on(t=>{const a=1.8*(1-A.ease(t,1,4)); tiles.forEach((m,k)=>{const u=k/(N-1),p=P(u,a); m.position.set(p[0],p[1],p[2]); m.rotation.y=rnd[k]*a*.9; m.rotation.z=rnd[k]*a*.3;});
+    const u=L2.ph(t*.06,1), p=P(u,a); walker.position.set(p[0],p[1]+.03,p[2]); L4.walk(walker,t);
+    lamp.userData.halo.scale.setScalar(1+.15*Math.sin(t*2)+.6*A.ease(t,1,4));});
+  return A.go();};
+
+/* دنیا سراچه امتحان: a small house of glass; inside it a person, tests above, a timeline from start to end */
+S.examhall=el=>{const A=stage(el,{cam:[0,3,10.5],look:[0,1.7,0]}),{T,sc,M,C}=A; L2.floor(A,4.4);
+  const room=new T.Group(); sc.add(room);
+  const box=new T.LineSegments(new T.EdgesGeometry(new T.BoxGeometry(4.4,3,3)),M.line(C.gold,.8)); box.position.y=1.5; room.add(box);
+  const roof=new T.LineSegments(new T.EdgesGeometry(new T.ConeGeometry(3.3,1.3,4)),M.line(C.ember,.85)); roof.rotation.y=Math.PI/4; roof.scale.set(1,1,.72); roof.position.y=3.65; room.add(roof);
+  const wall=new T.Mesh(new T.BoxGeometry(4.4,3,3),M.glow(C.gold,.035)); wall.position.y=1.5; room.add(wall);
+  const mt=L2.skin(T,C,.15), man=A.human(mt); man.scale.setScalar(.6); man.position.z=.2; sc.add(man);
+  const s=new T.Vector3(-3.6,.08,2.4), e=new T.Vector3(3.6,.08,2.4), tl=L2.line(A,C.gold,.6); tl.set(s,e);
+  const a0=A.orb(.1,C.gold,3), a1=A.orb(.1,C.ember,3); a0.position.copy(s); a1.position.copy(e); sc.add(a0,a1);
+  const mk=A.orb(.13,C.gold,3.5); sc.add(mk);
+  const tests=[...Array(6)].map((_,k)=>{const o=new T.Mesh(new T.OctahedronGeometry(.16),M.gold); o.position.set(-1.6+k*.64,2.45+.2*Math.sin(k*1.7),-.6); sc.add(o); return o;});
+  A.on(t=>{const u=L2.ph(t*.1,1); mk.position.lerpVectors(s,e,u); room.scale.setScalar(.001+A.ease(t,0,1.2));
+    tests.forEach((o,k)=>{o.rotation.set(t,t*.7,0); const near=Math.max(0,1-Math.abs(u-k/5)*4); o.scale.setScalar(.7+.7*near);});
+    mt.emissiveIntensity=.12+.2*(.5+.5*Math.sin(t*1.4)); man.rotation.y=Math.sin(t*.5)*.4;});
+  return A.go();};
+
+/* رولگردانی: curtains open on a stage; one person plays his role under the spotlight */
+S.actor=el=>{const A=stage(el,{cam:[0,2.6,10.5],look:[0,1.8,0]}),{T,sc,M,C}=A;
+  const plat=new T.Mesh(new T.CylinderGeometry(2.6,2.8,.3,48),M.dark); plat.position.y=.15; sc.add(plat);
+  const ring=new T.Mesh(new T.TorusGeometry(2.65,.03,8,96),M.gold); ring.rotation.x=Math.PI/2; ring.position.y=.31; sc.add(ring);
+  const mt=L2.skin(T,C,.2), man=A.human(mt); man.scale.setScalar(.7); man.position.y=.3; sc.add(man);
+  const spot=L4.beam(A,0,0,1.5,7); spot.position.y=3.8;
+  const cm=new T.MeshStandardMaterial({color:C.ember.clone(),roughness:.8,emissive:C.ember.clone(),emissiveIntensity:.25,side:T.DoubleSide});
+  const cur=[-1,1].map(s=>{const c=new T.Mesh(new T.PlaneGeometry(2.8,5.2),cm); c.position.set(s*1.4,2.6,1.4); sc.add(c); return {c,s};});
+  const top=new T.Mesh(new T.BoxGeometry(6.6,.3,.3),M.gold); top.position.set(0,5.25,1.4); sc.add(top);
+  const an=Math.PI/2-.18;
+  A.on(t=>{const o=A.ease(t,.3,2); cur.forEach(({c,s})=>{c.position.x=s*(1.4+2.1*o); c.scale.x=1-.5*o;}); spot.material.opacity=.15*o;
+    man.userData.armL.rotation.z=an-.35*(.5+.5*Math.sin(t*1.3)); man.userData.armR.rotation.z=-an+.35*(.5+.5*Math.sin(t*1.3+1.5)); man.rotation.y=Math.sin(t*.5)*.7; mt.emissiveIntensity=.1+.25*o;});
+  return A.go();};
+
+/* فلم حیات: a film strip; frames of childhood, youth and old age */
+S.filmlife=el=>{const A=stage(el,{cam:[0,2,10.5],look:[0,1.9,0]}),{T,sc,M,C}=A;
+  const strip=new T.Group(); strip.position.y=1.9; sc.add(strip); const W=11;
+  [1.75,-1.75].forEach(y=>{const b=new T.Mesh(new T.BoxGeometry(W,.42,.08),M.dark); b.position.y=y; strip.add(b);
+    for(let x=-W/2+.3;x<W/2;x+=.5){const h=new T.Mesh(new T.PlaneGeometry(.22,.18),M.glow(C.gold,.7)); h.position.set(x,y,.05); strip.add(h);}});
+  const specs=[[.42,0,W4.child],[.66,0,W4.young],[.6,.22,W4.old]];
+  const frames=specs.map(([s,bend,lab],k)=>{const f=new T.Group(); f.position.x=(k-1)*3.4; strip.add(f);
+    const bg=new T.Mesh(new T.PlaneGeometry(3,3.05),M.glow(C.ember,.07)); f.add(bg); L2.edges(A,bg,C.gold,.7);
+    const m=A.human(L2.skin(T,C,.15+k*.04)); m.scale.setScalar(s); m.position.y=-1.45; m.rotation.x=bend; f.add(m);
+    if(bend){const cane=new T.Mesh(new T.CylinderGeometry(.03,.03,1.1,8),M.gold); cane.position.set(.6,-.92,.25); cane.rotation.z=.1; f.add(cane);}
+    return {f,bg,L:A.label(lab,L2.anchor(f,1.15),"gold")};});
+  A.on(t=>{strip.position.x=Math.sin(t*.25)*.7; frames.forEach((q,k)=>{const e=A.ease(t,.3+k*.7,.8); q.f.scale.setScalar(.001+e); q.L.op=e; q.bg.material.opacity=.05+.12*Math.max(0,Math.sin(t*.8-k*2.1));});});
+  return A.go();};
+
+/* شب و روز، فصول اربعه و مکان‌ها: four-season ground turns, sun and moon trade places, places light up */
+S.timeplace=el=>{const A=stage(el,{cam:[0,4.6,10.5],look:[0,1.4,0]}),{T,sc,M,C}=A;
+  const disc=new T.Group(); sc.add(disc);
+  ["#7fc97a","#f4b740","#e0703a","#a9c6ff"].forEach((c,k)=>{const q=new T.Mesh(new T.CircleGeometry(3.6,32,k*Math.PI/2,Math.PI/2),M.glow(new T.Color(c),.18)); q.rotation.x=-Math.PI/2; disc.add(q);});
+  const rim=new T.Mesh(new T.TorusGeometry(3.6,.03,8,120),M.gold); rim.rotation.x=Math.PI/2; disc.add(rim);
+  const pins=[...Array(8)].map((_,k)=>{const a=k/8*Math.PI*2+.2,p=new T.Mesh(new T.ConeGeometry(.12,.45,12),M.ember); p.rotation.x=Math.PI; p.position.set(Math.cos(a)*2.8,.25,Math.sin(a)*2.8); disc.add(p); return p;});
+  const man=A.human(L2.skin(T,C,.2)); man.scale.setScalar(.5); sc.add(man);
+  const sun=A.orb(.35,C.gold,2.6), moon=A.orb(.22,new T.Color("#cfd8ff"),2.4); sc.add(sun,moon);
+  A.label(W4.day,L2.anchor(sun,.75),"gold"); A.label(W4.night,L2.anchor(moon,.6),"");
+  A.on(t=>{disc.rotation.y=t*.15; const a=t*.45; sun.position.set(Math.cos(a)*4.4,2.4+Math.sin(a)*2,-1.2); moon.position.set(-Math.cos(a)*4.4,2.4-Math.sin(a)*2,-1.2);
+    pins.forEach((p,k)=>p.scale.setScalar(1+.6*Math.max(0,Math.sin(t*1.6-k*.8))));});
+  return A.go();};
+
+/* تعیین جهت به یکی از دو طرف: from the pages of life a needle swings between the Maker and the made */
+S.twodirections=el=>{const A=stage(el,{cam:[0,3,10.5],look:[0,2.2,0]}),{T,sc,M,C}=A; L2.floor(A,4);
+  const bk=L2.book(A,1); bk.position.set(0,.55,1.4); sc.add(bk);
+  const mp=new T.Vector3(-2.6,4.1,-1), dp=new T.Vector3(2.6,3.6,-1);
+  const maker=A.star(.9,.05,M.gold); maker.position.copy(mp); sc.add(maker); const mo=A.orb(.3,C.gold,3.4); mo.position.copy(mp); sc.add(mo);
+  const made=new T.Group(); made.position.copy(dp); sc.add(made);
+  [[new T.BoxGeometry(.5,.5,.5),-.5,0],[new T.CylinderGeometry(.25,.25,.6,16),.45,.3],[new T.OctahedronGeometry(.32),0,.75],[new T.TorusGeometry(.25,.08,10,24),.35,-.5]].forEach(([g,x,y])=>{const o=new T.Mesh(g,M.mut); o.position.set(x,y,0); made.add(o);});
+  const gr=A.gear(.32,10,.15,M.mut); gr.position.set(-.45,-.65,0); made.add(gr);
+  A.label(W4.maker,[mp.x,mp.y+1.25,mp.z],"gold"); A.label(W4.made,[dp.x,dp.y+1.35,dp.z],"");
+  const base=new T.Vector3(0,1.15,1.3), needle=new T.Group(); needle.position.copy(base); sc.add(needle);
+  const sh=new T.Mesh(new T.CylinderGeometry(.04,.04,1.6,8),M.gold); sh.position.y=.8; const tip=new T.Mesh(new T.ConeGeometry(.14,.35,16),M.ember); tip.position.y=1.75; needle.add(sh,tip);
+  const am=Math.atan2(base.x-mp.x,mp.y-base.y), ad=-Math.atan2(dp.x-base.x,dp.y-base.y);
+  const N=160,P=L2.pts(A,N,.08,C.gold), sd=[...Array(N)].map(()=>Math.random()), tg=new T.Vector3(), v=new T.Vector3();
+  A.on(t=>{const e=A.ease(t,3,2), sw=.5+.5*Math.sin(t*1.6), ang=(ad+(am-ad)*sw)*(1-e)+am*e; needle.rotation.z=ang;
+    const w=Math.min(1,Math.max(0,(ang-ad)/(am-ad))); tg.lerpVectors(dp,mp,w);
+    sd.forEach((s,k)=>{const u=L2.ph(t*.35+s,1); v.lerpVectors(base,tg,u); P.a[k*3]=v.x+Math.sin(k+t*2)*.12; P.a[k*3+1]=v.y+Math.sin(u*Math.PI)*.4; P.a[k*3+2]=v.z+Math.cos(k+t*2)*.12;}); P.up();
+    maker.rotation.z=t*.2; made.rotation.y=t*.4; mo.userData.halo.scale.setScalar(1+.3*w*(.5+.5*Math.sin(t*3)));});
+  return A.go();};
+
+/* خواه و ناخواه در میانه: two streams of events flow past a person standing in the middle */
+S.willy=el=>{const A=stage(el,{cam:[0,3,10.5],look:[0,1.6,0]}),{T,sc,M,C}=A; L2.floor(A,4.4);
+  const mt=L2.skin(T,C,.18), man=A.human(mt); man.scale.setScalar(.6); sc.add(man);
+  const mk=(n,col,add)=>({p:L2.pts(A,n,.07,col,add,.85),q:[...Array(n)].map(()=>[Math.random()*10-5,Math.random()*3.6+.1,Math.random()*3-1.5,.6+Math.random()*1.6])});
+  const streams=[[mk(420,C.gold,true),1],[mk(300,VIOLET(),false),-1]];
+  A.on((t,dt)=>{streams.forEach(([S2,dir])=>{S2.q.forEach((v,k)=>{v[0]+=dir*v[3]*(dt||0); if(v[0]>5)v[0]=-5; if(v[0]<-5)v[0]=5; const near=Math.exp(-(v[0]*v[0])/1.2)*(v[1]<2.4?1:.3);
+      S2.p.a[k*3]=v[0]; S2.p.a[k*3+1]=v[1]+Math.sin(t+k)*.08; S2.p.a[k*3+2]=v[2]+(v[2]>=0?1:-1)*near;}); S2.p.up();});
+    man.rotation.y=Math.sin(t*.8)*.4; man.rotation.z=Math.sin(t*1.1)*.04;});
+  return A.go();};
+
+/* صحت و مریضی ... آزادی و محبوسی: a turning wheel of the six pairs; one side bright, the other dim */
+S.opposites=el=>{const A=stage(el,{cam:[0,2.6,11],look:[0,2.6,0]}),{T,sc,M,C}=A; L2.floor(A,4.2);
+  const wheel=new T.Group(); wheel.position.set(0,3,-.6); sc.add(wheel);
+  wheel.add(new T.Mesh(new T.TorusGeometry(2.6,.05,10,120),M.gold)); wheel.add(A.orb(.16,C.gold,3));
+  const prs=W4.pairs||[], n=prs.length||1, nodes=[];
+  prs.forEach(([a,b],k)=>{const ang=k/n*Math.PI; const sp=new T.Mesh(new T.CylinderGeometry(.018,.018,5.2,6),M.ember); sp.rotation.z=ang-Math.PI/2; wheel.add(sp);
+    [[a,ang,C.gold,"gold"],[b,ang+Math.PI,C.mut,""]].forEach(([w,an,c,cls])=>{const o=A.orb(.1,c,2.8); o.position.set(Math.cos(an)*2.6,Math.sin(an)*2.6,0); wheel.add(o); nodes.push({o,L:A.label(w,L2.anchor(o,.32),cls)});});});
+  const man=A.human(L2.skin(T,C,.2)); man.scale.setScalar(.45); man.position.z=1.3; sc.add(man);
+  const v=new THREE.Vector3();
+  A.on(t=>{wheel.rotation.z=t*.22; wheel.scale.setScalar(.001+A.ease(t,0,1.2));
+    nodes.forEach(q=>{q.o.getWorldPosition(v); const hi=(v.y-.4)/5.2; q.o.scale.setScalar(.7+.8*Math.max(0,hi)); q.L.op=A.ease(t,.8,1)*(.45+.55*Math.max(0,hi));});
+    man.rotation.y=Math.sin(t*.6)*.3;});
+  return A.go();};
+
+/* بر سعید و شقی می‌رسد و می‌گذرد: events drift over both people and move on */
+S.passing=el=>{const A=stage(el,{cam:[0,2.8,10.5],look:[0,1.7,0]}),{T,sc,M,C}=A; L2.floor(A,4.4);
+  const g1=A.human(L4.goldM(T,C,.3)); g1.scale.setScalar(.62); g1.position.x=-1.7; sc.add(g1);
+  const g2=A.human(L4.dim(T,C)); g2.scale.setScalar(.62); g2.position.x=1.7; sc.add(g2);
+  A.label(W4.happy,L2.anchor(g1,3.5),"gold"); A.label(W4.wretched,L2.anchor(g2,3.5),"");
+  const cols=[C.gold,VIOLET(),C.ember,C.sea], ev=[...Array(10)].map((_,k)=>{const o=A.orb(.12,cols[k%4],3); sc.add(o); return {o,ph:k/10,y:2.6+(k%3)*.45,z:(k%2?-.4:.4)};});
+  const rings=[g1,g2].map(g=>{const r=new T.Mesh(new T.TorusGeometry(.7,.03,8,48),M.glow(C.gold,0)); r.rotation.x=-Math.PI/2; r.position.set(g.position.x,.05,0); sc.add(r); return r;});
+  A.on(t=>{const near=[0,0]; ev.forEach(e=>{const u=L2.ph(t*.08+e.ph,1), x=6-12*u; e.o.position.set(x,e.y+Math.sin(t*1.5+e.ph*9)*.2,e.z); e.o.scale.setScalar(.001+Math.min(1,(1-Math.abs(x)/6)*3));
+      near[0]=Math.max(near[0],Math.exp(-Math.pow(x+1.7,2)*2)); near[1]=Math.max(near[1],Math.exp(-Math.pow(x-1.7,2)*2));});
+    rings.forEach((r,k)=>{r.material.opacity=.85*near[k]; r.scale.setScalar(1+near[k]*.6);});});
+  return A.go();};
+
+/* علم معاش: turning gears, coins stacking, a book of skill */
+S.livelihood=el=>{const A=stage(el,{cam:[0,3.4,10.5],look:[0,1.7,0]}),{T,sc,M,C}=A; L2.floor(A,4.4);
+  const g1=A.gear(.9,12,.25,M.gold), g2=A.gear(.62,9,.25,M.ember); g1.position.set(-.9,2.2,-.6); g2.position.set(.78,2.86,-.6); sc.add(g1,g2);
+  const stacks=[...Array(4)].map((_,k)=>{const g=new T.Group(); g.position.set(-2+k*1.05,0,1.4); sc.add(g); return [...Array(7)].map((_,j)=>{const c=new T.Mesh(new T.CylinderGeometry(.26,.26,.08,24),M.gold); c.position.y=.05+j*.09; g.add(c); return c;});});
+  const bk=L2.book(A,.7); bk.position.set(2.5,.45,.6); bk.rotation.y=-.5; sc.add(bk);
+  A.label(W4.maash,[-.1,4.3,-.6],"gold");
+  A.on(t=>{g1.rotation.z=t*.6; g2.rotation.z=-t*.6*12/9+.17; stacks.forEach((cs,k)=>{const n=1+Math.floor(L2.ph(t*.9+k*1.3,8)); cs.forEach((c,j)=>c.visible=j<n);}); bk.position.y=.45+.06*Math.sin(t*1.5);});
+  return A.go();};
+
+/* علم معاد: a stair climbs to a gate of light */
+S.hereafter=el=>{const A=stage(el,{cam:[3,3.4,11],look:[0,2.8,-2]}),{T,sc,M,C}=A; L2.floor(A,4);
+  const N=12, steps=[...Array(N)].map((_,k)=>{const s=new T.Mesh(new T.BoxGeometry(1.6,.14,.7),k%2?M.gold:M.ember); s.position.set(0,.1+k*.42,1.6-k*.62); sc.add(s); return s;});
+  const top=new T.Vector3(0,.1+N*.42,1.6-N*.62);
+  const gate=new T.Mesh(new T.TorusGeometry(1.1,.08,12,64,Math.PI),M.gold); gate.position.copy(top); sc.add(gate);
+  [-1.1,1.1].forEach(x=>{const p=new T.Mesh(new T.CylinderGeometry(.08,.08,.6,12),M.gold); p.position.set(x,top.y-.3,top.z); sc.add(p);});
+  const lg=new T.Mesh(new T.CircleGeometry(1.03,48,0,Math.PI),M.glow(C.gold,.35)); lg.position.copy(top); sc.add(lg);
+  const lg2=new T.Mesh(new T.PlaneGeometry(2.06,.6),M.glow(C.gold,.35)); lg2.position.set(top.x,top.y-.3,top.z); sc.add(lg2);
+  A.label(W4.maad,[top.x,top.y+1.6,top.z],"gold");
+  const mt=L2.skin(T,C,.2), man=A.human(mt); man.scale.setScalar(.32); sc.add(man);
+  A.on(t=>{const u=L2.ph(t*.09,1), f=u*(N-1), k=Math.floor(f), s=steps[k].position, s2=steps[Math.min(N-1,k+1)].position, fr=f-k;
+    man.position.set(0,s.y+.07+(s2.y-s.y)*fr,s.z+(s2.z-s.z)*fr); L4.walk(man,t);
+    mt.emissiveIntensity=.15+.6*u; const o=.25+.12*Math.sin(t*2); lg.material.opacity=o; lg2.material.opacity=o; steps.forEach((st,i)=>st.scale.x=1+.1*Math.exp(-Math.pow(i-f,2)));});
+  return A.go();};
+
+/* انسان‌های خوب: each keeps his own calm circle and does not press into the circles of others */
+S.noharm=el=>{const A=stage(el,{cam:[0,5,10],look:[0,.9,0]}),{T,sc,M,C}=A;
+  const ppl=[[0,0,1]].concat([...Array(6)].map((_,k)=>{const a=k/6*Math.PI*2; return [Math.cos(a)*3,Math.sin(a)*2.2,0];}));
+  const items=ppl.map(([x,z,me])=>{const m=A.human(L2.skin(T,C,me?.28:.12)); m.scale.setScalar(.42); m.position.set(x,0,z); sc.add(m);
+    const d=new T.Mesh(new T.CircleGeometry(1,48),M.glow(me?C.gold:C.ember,.12)); d.rotation.x=-Math.PI/2; d.position.set(x,.02,z); sc.add(d);
+    const r=new T.Mesh(new T.TorusGeometry(1,.025,8,64),M.glow(me?C.gold:C.ember,.6)); r.rotation.x=-Math.PI/2; r.position.set(x,.03,z); sc.add(r); return {m,d,r,me};});
+  A.label(W4.good,[0,1.9,0],"gold");
+  A.on(t=>{items.forEach((it,k)=>{const s=it.me?.9+.25*A.ease(t,.5,1.5)+.04*Math.sin(t*2):.8+.06*Math.sin(t*1.5+k); it.d.scale.setScalar(s); it.r.scale.setScalar(s); it.m.rotation.y=Math.sin(t*.5+k)*.4;});});
+  return A.go();};
+
+/* بهتر: one gives money, effort and words to the people */
+S.serve=el=>{const A=stage(el,{cam:[0,4,10.5],look:[0,1.3,0]}),{T,sc,M,C}=A; L2.floor(A,4.6);
+  const me=A.human(L4.goldM(T,C,.3)); me.scale.setScalar(.55); me.position.z=-.8; sc.add(me);
+  A.label(W4.better,[0,2.35,-.8],"gold");
+  const groups=[-2.8,0,2.8].map(x=>{[...Array(3)].forEach((_,k)=>{const m=A.human(L2.skin(T,C,.1)); m.scale.setScalar(.32); m.position.set(x+(k-1)*.55,0,2+(k%2)*.3); sc.add(m);}); return x;});
+  [W4.mali,W4.jani,W4.zabani].forEach((w,k)=>A.label(w,[groups[k],1.55,2.2],""));
+  const src=new T.Vector3(0,1.5,-.8), tgt=groups.map(x=>new T.Vector3(x,1,2.1));
+  const coins=[...Array(6)].map(()=>{const c=new T.Mesh(new T.CylinderGeometry(.13,.13,.04,20),M.gold); sc.add(c); return c;});
+  const orbs=[...Array(6)].map(()=>{const o=A.orb(.07,C.ember,3); sc.add(o); return o;});
+  const waves=[...Array(4)].map(()=>{const r=new T.Mesh(new T.TorusGeometry(.3,.025,8,40),M.glow(C.gold,.8)); sc.add(r); return r;});
+  const arc=(o,u,to)=>{o.position.lerpVectors(src,to,u); o.position.y+=Math.sin(u*Math.PI)*1.4;}, an=Math.PI/2-.18;
+  A.on(t=>{coins.forEach((c,k)=>{arc(c,L2.ph(t*.45+k/6,1),tgt[0]); c.rotation.set(Math.PI/2,0,t*4);});
+    orbs.forEach((o,k)=>arc(o,L2.ph(t*.45+k/6,1),tgt[1]));
+    waves.forEach((w,k)=>{const u=L2.ph(t*.4+k/4,1); w.position.lerpVectors(src,tgt[2],u); w.lookAt(tgt[2]); w.scale.setScalar(.6+u*1.6); w.material.opacity=.8*(1-u);});
+    me.userData.armL.rotation.z=an-.2*(.5+.5*Math.sin(t*2)); me.userData.armR.rotation.z=-an+.2*(.5+.5*Math.sin(t*2));});
+  return A.go();};
+
+/* نیکوتر از هردو طبقه: three steps — good, better, and best under the light */
+S.faithtop=el=>{const A=stage(el,{cam:[0,3.6,11],look:[0,2.4,0]}),{T,sc,M,C}=A; L2.floor(A,4.6);
+  const tiers=[[-2.4,.5,W4.good,.1],[2.4,1.1,W4.better,.18],[0,1.9,W4.best,.3]].map(([x,h,lab,ei],k)=>{const b=new T.Mesh(new T.BoxGeometry(2,h,1.6),k===2?M.gold:M.dark); b.position.set(x,h/2,0); sc.add(b); L2.edges(A,b,C.gold,.6);
+    const m=A.human(k===2?L4.goldM(T,C,.35):L2.skin(T,C,ei)); m.scale.setScalar(.5); m.position.set(x,h,0); sc.add(m);
+    return {b,m,h,L:A.label(lab,[x,h+1.85,0],k===2?"gold":"")};});
+  const bm=L4.beam(A,0,0,1.1,6); bm.position.y=4.9;
+  const star=A.star(.55,.04,M.gold); star.position.set(0,5.5,0); sc.add(star); const so=A.orb(.16,C.gold,3); so.position.copy(star.position); sc.add(so);
+  A.on(t=>{tiers.forEach((q,k)=>{const e=A.ease(t,.3+k*.6,.8); q.b.scale.y=.001+e; q.b.position.y=q.h*e/2; q.m.position.y=q.h*e; q.m.visible=e>.05; q.L.op=e;});
+    bm.material.opacity=.15*A.ease(t,2.2,1); star.rotation.z=t*.4; so.scale.setScalar(.001+A.ease(t,2.2,1));});
+  return A.go();};
+
+/* ارتقای سویه‌ها: five pillars rise — scientific, economic, social, political, cultural */
+S.levels=el=>{const A=stage(el,{cam:[0,3.4,10.5],look:[0,2,0]}),{T,sc,M,C}=A; L2.floor(A,4.6);
+  const F=W4.fields||[], cols=[C.gold,C.ember,C.sea,VIOLET(),new T.Color("#7fc97a")];
+  const bars=F.map((f,k)=>{const x=(k-2)*1.5, c=cols[k%5], mt=new T.MeshStandardMaterial({color:c,emissive:c,emissiveIntensity:.35,roughness:.4,metalness:.3}), b=new T.Mesh(new T.BoxGeometry(.8,1,.8),mt); b.position.x=x; sc.add(b);
+    const top=A.orb(.1,c,3); sc.add(top); A.label(f,L2.anchor(top,.45),"gold"); return {b,top,x,h:2+k*.3+(k%2)*.4};});
+  const crowd=[...Array(12)].map((_,k)=>{const p=L3.pawn(A,L2.skin(T,C,.18)); p.position.set(-3.3+k*.6,0,2.2+(k%2)*.3); sc.add(p); return p;});
+  A.on(t=>{bars.forEach((q,k)=>{const h=.05+q.h*A.ease(t,.3+k*.3,1.6)+.06*Math.sin(t*1.5+k); q.b.scale.y=h; q.b.position.y=h/2; q.top.position.set(q.x,h+.15,0);}); crowd.forEach((p,k)=>p.position.y=Math.abs(Math.sin(t*2+k))*.06);});
+  return A.go();};
+
+/* بلندتر از توان: effort fills the glass and rises above the ring of capacity */
+S.beyond=el=>{const A=stage(el,{cam:[0,3,10.5],look:[0,2.4,0]}),{T,sc,M,C}=A; L2.floor(A,4);
+  const tube=new T.Mesh(new T.CylinderGeometry(.55,.55,5,40,1,true),new T.MeshStandardMaterial({color:C.ink,transparent:true,opacity:.12,side:T.DoubleSide,depthWrite:false})); tube.position.set(.9,2.5,0); sc.add(tube);
+  const fill=new T.Mesh(new T.CylinderGeometry(.5,.5,1,40),new T.MeshStandardMaterial({color:C.gold,emissive:C.gold,emissiveIntensity:.6,transparent:true,opacity:.85})); fill.position.x=.9; sc.add(fill);
+  const capY=2.6, cm=M.ember.clone(), cap=new T.Mesh(new T.TorusGeometry(.75,.04,8,64),cm); cap.rotation.x=Math.PI/2; cap.position.set(.9,capY,0); sc.add(cap);
+  A.label(W4.capacity,[2.4,capY,0],"");
+  const mt=L2.skin(T,C,.2), man=A.human(mt); man.scale.setScalar(.6); man.position.set(-1.2,0,.2); sc.add(man);
+  const N=120,P=L2.pts(A,N,.08,C.gold), sd=[...Array(N)].map(()=>Math.random()), a=new T.Vector3(-.35,1.55,.2), b=new T.Vector3(), v=new T.Vector3();
+  A.on(t=>{const c=L2.ph(t,8), h=.05+4.8*A.ease(c,.3,5); fill.scale.y=h; fill.position.y=h/2; const over=h>capY;
+    cm.emissiveIntensity=over?1:.3; mt.emissiveIntensity=over?.5:.18; b.set(.9,h,0);
+    sd.forEach((s,k)=>{const u=L2.ph(t*.5+s,1); v.lerpVectors(a,b,u); P.a[k*3]=v.x; P.a[k*3+1]=v.y+Math.sin(u*Math.PI)*.8; P.a[k*3+2]=v.z+Math.sin(k)*.1;}); P.up();
+    man.userData.armR.rotation.z=-(Math.PI/2-.18)+.25+.1*Math.sin(t*3);});
+  return A.go();};
+
+/* جامعه اسلام عقب‌افتاده است: lights race far ahead on the road; a group walks far behind */
+S.behind=el=>{const A=stage(el,{cam:[0,4.2,10.5],look:[0,.8,-2]}),{T,sc,M,C}=A;
+  const road=new T.Mesh(new T.PlaneGeometry(2.6,18),M.glow(C.gold,.06)); road.rotation.x=-Math.PI/2; road.position.z=-4; sc.add(road);
+  [-1.3,1.3].forEach(x=>{const l=L2.line(A,C.gold,.5); l.set(new T.Vector3(x,.02,5),new T.Vector3(x,.02,-13));});
+  const dashes=[...Array(12)].map(()=>{const d=new T.Mesh(new T.BoxGeometry(.08,.02,.5),M.glow(C.gold,.6)); sc.add(d); return d;});
+  const ahead=[...Array(7)].map((_,k)=>{const o=A.orb(.13,k%2?C.ember:C.sea,3); sc.add(o); return {o,x:(k%3-1)*.6,ph:k/7};});
+  const group=[...Array(5)].map((_,k)=>{const m=A.human(L4.dim(T,C,.06)); m.scale.setScalar(.36); m.position.set((k-2)*.5,0,2.9+(k%2)*.4); sc.add(m); return m;});
+  const finish=A.orb(.32,C.gold,3.2); finish.position.set(0,.8,-12); sc.add(finish);
+  A.on(t=>{ahead.forEach(a=>{const u=L2.ph(t*.12+a.ph,1); a.o.position.set(a.x,.35,1-12*u); a.o.scale.setScalar(.001+(1-u*.5)*Math.min(1,u*8));});
+    dashes.forEach((d,k)=>d.position.set(0,.02,4-L2.ph(t*1.5+k*1.5,18)));
+    group.forEach((m,k)=>{L4.walk(m,t*.4+k,3); m.position.z=2.9+(k%2)*.4+.06*Math.sin(t*.7+k);});});
+  return A.go();};
+
+/* آری! ناکامان‌شان کامیاب: the one who fell rises in light */
+S.fallrise=el=>{const A=stage(el,{cam:[0,2.8,10.5],look:[0,1.8,0]}),{T,sc,M,C}=A; L2.floor(A,4.2);
+  const mt=new T.MeshStandardMaterial({color:C.mut.clone(),roughness:.6,emissive:C.gold.clone(),emissiveIntensity:0}), m=A.human(mt); m.scale.setScalar(.65); sc.add(m);
+  const big=A.label(W4.yes,[0,4.5,0],"big");
+  const N=220,P=L2.pts(A,N,.08,C.gold), sd=[...Array(N)].map(()=>[Math.random()*6.28,.3+Math.random()*1.4,Math.random()]);
+  A.on(t=>{const c=L2.ph(t,9), up=A.ease(c,1.2,2.2), gl=A.ease(c,2.4,2);
+    m.rotation.x=-(1-up)*Math.PI/2; m.position.y=gl*.5; mt.color.copy(C.mut).lerp(C.gold,gl); mt.emissiveIntensity=.45*gl; big.op=A.ease(c,.2,.8);
+    sd.forEach((q,k)=>{const u=L2.ph(t*.25+q[2],1), a=q[0]+t*.5; P.a[k*3]=Math.cos(a)*q[1]; P.a[k*3+1]=gl*.5+u*4; P.a[k*3+2]=Math.sin(a)*q[1];}); P.up(); P.m.material.opacity=.9*gl;});
+  return A.go();};
+
+/* برگزیدگان رب‌الارباب: beams from above choose and light up the chosen ones */
+S.chosen=el=>{const A=stage(el,{cam:[0,3.4,11],look:[0,2,0]}),{T,sc,M,C}=A; L2.floor(A,4.8);
+  const men=[...Array(7)].map((_,k)=>{const mt=L2.skin(T,C,.1), m=A.human(mt); m.scale.setScalar(.45); m.position.set((k-3)*1.1,0,(k%2)*.6); sc.add(m); return {m,mt};});
+  const sel=[1,3,5], beams=sel.map(k=>L4.beam(A,men[k].m.position.x,men[k].m.position.z,.6,7));
+  const star=A.star(1,.05,M.gold); star.position.set(0,6,-1.5); sc.add(star); const so=A.orb(.25,C.gold,3); so.position.copy(star.position); sc.add(so);
+  A.on(t=>{sel.forEach((k,i)=>{const e=A.ease(t,.8+i*.6,1); beams[i].material.opacity=.14*e; men[k].mt.color.copy(C.ink).lerp(C.gold,e); men[k].mt.emissiveIntensity=.1+.35*e;}); star.rotation.z=t*.25;});
+  return A.go();};
+
+/* مدرسه قرآن دست‌ناخورده: a hall, and before it the open Book inside an untouched sphere of light */
+S.quranschool=el=>{const A=stage(el,{cam:[0,3,10.5],look:[0,2,0]}),{T,sc,M,C}=A; L2.floor(A,4.4);
+  const hall=new T.Group(); sc.add(hall);
+  [-1.8,-.6,.6,1.8].forEach(x=>{const c=new T.Mesh(new T.CylinderGeometry(.14,.16,2.6,16),M.gold); c.position.set(x,1.3,-1.4); hall.add(c);});
+  const lint=new T.Mesh(new T.BoxGeometry(4.4,.25,.6),M.gold); lint.position.set(0,2.72,-1.4); hall.add(lint);
+  const dome=new T.Mesh(new T.SphereGeometry(1.2,40,20,0,Math.PI*2,0,Math.PI/2),M.ember); dome.position.set(0,2.85,-1.4); hall.add(dome);
+  const bk=L2.book(A,.8); bk.rotation.x=.35; bk.position.set(0,1.4,1); sc.add(bk);
+  const bub=new T.Mesh(new T.SphereGeometry(1.25,40,30),M.glow(C.gold,.08)); sc.add(bub);
+  const ring=new T.Mesh(new T.TorusGeometry(1.27,.015,8,96),M.glow(C.gold,.7)); sc.add(ring);
+  const dots=[...Array(5)].map(()=>{const o=A.orb(.05,VIOLET(),3); sc.add(o); return o;});
+  A.on(t=>{const y=1.4+.08*Math.sin(t*1.4); bk.position.y=y; bub.position.set(0,y,1); ring.position.set(0,y,1); ring.rotation.set(t*.5,t*.3,0);
+    dots.forEach((o,k)=>{const a=t*.6+k*1.25, r=1.6+.15*Math.sin(t*2+k); o.position.set(Math.cos(a)*r,y+Math.sin(a*1.3)*.5,1+Math.sin(a)*r);});
+    hall.scale.setScalar(.001+A.ease(t,0,1));});
+  return A.go();};
+
+/* رسانیدن شایقین به هدف علیا: seekers climb a spiral path to the high star */
+S.goal=el=>{const A=stage(el,{cam:[0,3,11],look:[0,2.7,0]}),{T,sc,M,C}=A; L2.floor(A,4.4);
+  const pts=[]; for(let k=0;k<=200;k++){const u=k/200,a=u*Math.PI*4,r=3.2*(1-u*.75); pts.push(new T.Vector3(Math.cos(a)*r,.1+u*4.4,Math.sin(a)*r));}
+  const curve=new T.CatmullRomCurve3(pts); sc.add(new T.Mesh(new T.TubeGeometry(curve,300,.04,8,false),M.glow(C.gold,.55)));
+  const sp=curve.getPoint(1).clone(); sp.y+=.7; const star=A.star(.6,.05,M.gold); star.position.copy(sp); sc.add(star); const so=A.orb(.22,C.gold,3.2); so.position.copy(sp); sc.add(so);
+  A.label(W4.goal1,[sp.x-1.7,sp.y+.7,sp.z],"gold"); A.label(W4.goal2,[sp.x+1.7,sp.y+.7,sp.z],"gold");
+  const walkers=[...Array(8)].map((_,k)=>{const p=L3.pawn(A,L2.skin(T,C,.25)); sc.add(p); return {p,ph:k/8};});
+  A.on(t=>{walkers.forEach(w=>{const u=L2.ph(t*.05+w.ph,1); w.p.position.copy(curve.getPoint(u)); w.p.scale.setScalar(.001+.8*(u>.95?(1-u)*20:1));}); star.rotation.z=t*.3; so.userData.halo.scale.setScalar(1+.2*Math.sin(t*2));});
+  return A.go();};
+
+/* همکاری یاران پاکدل: a ring of friends hand in hand, help coming down from above */
+S.helpers=el=>{const A=stage(el,{cam:[0,4.4,10],look:[0,1.3,0]}),{T,sc,M,C}=A; L2.floor(A,4);
+  const N=8, men=[...Array(N)].map((_,k)=>{const a=k/N*Math.PI*2, m=A.human(L2.skin(T,C,.2)); m.scale.setScalar(.45); m.position.set(Math.cos(a)*2.2,0,Math.sin(a)*2.2); m.rotation.y=-a-Math.PI/2; sc.add(m); return m;});
+  const hands=men.map(m=>{const l=new T.Object3D(),r=new T.Object3D(); l.position.set(-1.42,2.45,0); r.position.set(1.42,2.45,0); m.add(l,r); return {l,r};});
+  const links=men.map(()=>L2.line(A,C.gold,0));
+  const bm=L4.beam(A,0,0,1.6,7); const core=A.orb(.3,C.gold,3); core.position.y=1.3; sc.add(core);
+  const P=L2.pts(A,150,.08,C.gold), sd=[...Array(150)].map(()=>[Math.random()*6.28,Math.random()*1.2,Math.random()]);
+  const va=new T.Vector3(), vb=new T.Vector3();
+  A.on(t=>{sc.updateMatrixWorld(); const e=A.ease(t,.5,1.5);
+    links.forEach((L,k)=>{hands[k].r.getWorldPosition(va); hands[(k+1)%N].l.getWorldPosition(vb); L.set(va,vb); L.l.material.opacity=.9*e;});
+    bm.material.opacity=.13*e; core.scale.setScalar(.001+e*(1+.1*Math.sin(t*2)));
+    sd.forEach((q,k)=>{const u=L2.ph(t*.2+q[2],1); P.a[k*3]=Math.cos(q[0])*q[1]*(1-u*.7); P.a[k*3+1]=6.5-5.2*u; P.a[k*3+2]=Math.sin(q[0])*q[1]*(1-u*.7);}); P.up();});
+  return A.go();};
+
+/* بدون نظرداشت مادی: coins slip away; the heart glows and gives out light */
+S.selfless=el=>{const A=stage(el,{cam:[0,2.8,10.5],look:[0,1.8,0]}),{T,sc,M,C}=A; L2.floor(A,4.2);
+  const man=A.human(L2.skin(T,C,.2)); man.scale.setScalar(.65); sc.add(man);
+  const h=L2.heart(T,L3.red(T,"#ffb347",.7),.2); h.position.set(0,1.35,.22); sc.add(h);
+  const coins=[...Array(8)].map((_,k)=>{const mt=M.gold.clone(); mt.transparent=true; const c=new T.Mesh(new T.CylinderGeometry(.1,.1,.03,20),mt); sc.add(c); return {c,mt,ph:k/8,s:k%2?1:-1};});
+  const lights=[...Array(10)].map((_,k)=>{const o=A.orb(.07,C.gold,3); sc.add(o); return {o,ph:k/10,a:k/10*Math.PI*2};});
+  A.on(t=>{h.scale.setScalar(.2*L2.beat(t*1.2));
+    coins.forEach(q=>{const u=L2.ph(t*.3+q.ph,1); q.c.position.set(q.s*(.95+u*.3),1.65-1.6*u,.1); q.c.rotation.x=t*3; q.mt.opacity=1-u;});
+    lights.forEach(q=>{const u=L2.ph(t*.25+q.ph,1); q.o.position.set(Math.cos(q.a)*u*4.2,1.35+Math.sin(q.a*3)*.3+u*.6,Math.sin(q.a)*u*2.5+.25); q.o.scale.setScalar(.001+(1-u));});});
+  return A.go();};
+
+/* بمنه و فضله الکریم: grace falls like soft light from above */
+S.grace=el=>{const A=stage(el,{cam:[0,2.6,10.5],look:[0,2.3,0]}),{T,sc,M,C}=A; L2.floor(A,4.4);
+  const g=new T.Group(); g.position.y=4.7; sc.add(g); const s1=A.star(1.2,.05,M.gold), s2=A.star(.8,.04,M.ember); g.add(s1,s2); g.add(A.orb(.25,C.gold,3.2));
+  const N=400,P=L2.pts(A,N,.07,C.gold), sd=[...Array(N)].map(()=>[Math.random()*6.28,Math.random()*3.4,Math.random()]);
+  const mt=L2.skin(T,C,.15), man=A.human(mt); man.scale.setScalar(.5); sc.add(man); const an=Math.PI/2-.18;
+  man.userData.armL.rotation.z=an-.35; man.userData.armR.rotation.z=-an+.35;
+  A.on(t=>{s1.rotation.z=t*.2; s2.rotation.z=-t*.3;
+    sd.forEach((q,k)=>{const u=L2.ph(t*.15+q[2],1), r=q[1]*(.3+u*.7); P.a[k*3]=Math.cos(q[0])*r; P.a[k*3+1]=4.5-4.4*u; P.a[k*3+2]=Math.sin(q[0])*r*.6;}); P.up();
+    mt.emissiveIntensity=.15+.2*(.5+.5*Math.sin(t*1.2));});
+  return A.go();};
+
+/* پس از مطالعه برنامه: a man reads the scroll of the program line by line */
+S.reader=el=>{const A=stage(el,{cam:[0,2.6,9.5],look:[0,2,0]}),{T,sc,M,C}=A; L2.floor(A,4);
+  const man=A.human(L2.skin(T,C,.18)); man.scale.setScalar(.7); man.position.set(-1.4,0,0); man.rotation.y=.6; sc.add(man);
+  const sheet=new T.Group(); sheet.position.set(1.1,2.3,.4); sheet.rotation.y=-.45; sc.add(sheet);
+  sheet.add(new T.Mesh(new T.PlaneGeometry(2.2,2.9),new T.MeshStandardMaterial({color:new T.Color("#f3e6c8"),roughness:.6,emissive:C.gold,emissiveIntensity:.03,side:T.DoubleSide})));
+  sheet.children[0].material.color.multiplyScalar(.55);
+  [1.45,-1.45].forEach(y=>{const r=new T.Mesh(new T.CylinderGeometry(.09,.09,2.4,16),M.ember); r.rotation.z=Math.PI/2; r.position.y=y; sheet.add(r);});
+  const lines=[...Array(9)].map((_,k)=>{const l=new T.Mesh(new T.BoxGeometry(1.6-(k%3)*.25,.05,.02),M.glow(C.ember,.25)); l.position.set(0,1.1-k*.27,.02); sheet.add(l); return l;});
+  const eye=L2.line(A,C.gold,.35), va=new T.Vector3(), vb=new T.Vector3();
+  A.on(t=>{sc.updateMatrixWorld(); const k=Math.floor(L2.ph(t*1.2,10)); lines.forEach((l,i)=>{l.material.opacity=i<k?.9:i===k?.6+.3*Math.sin(t*8):.2;});
+    man.getWorldPosition(va); va.y+=1.95; lines[Math.min(8,k)].getWorldPosition(vb); eye.set(va,vb); eye.l.material.opacity=k<9?.35:0;});
+  return A.go();};
+
+/* کامل و جهان‌شمول طرح: rings of the plan wrap the whole globe and its places light up */
+S.globalplan=el=>{const A=stage(el,{cam:[0,2.6,10],look:[0,2.2,0]}),{T,sc,M,C}=A;
+  const gl=L4.globe(A,1.8); gl.position.y=2.2; sc.add(gl);
+  const rings=[[0,0],[1.1,.3],[-.9,.8],[Math.PI/2,0]].map(([x,z],k)=>{const r=new T.Mesh(new T.TorusGeometry(2.35+k*.1,.025,8,160),k%2?M.ember:M.gold); r.rotation.set(x,0,z); r.position.y=2.2; sc.add(r); return r;});
+  const D=L4.fib(320), a=new Float32Array(D.length*3); D.forEach((d,k)=>{a[k*3]=d.x*1.83; a[k*3+1]=d.y*1.83; a[k*3+2]=d.z*1.83;});
+  const geo=new T.BufferGeometry(); geo.setAttribute("position",new T.BufferAttribute(a,3)); const pts=new T.Points(geo,new T.PointsMaterial({color:C.gold,size:.09,transparent:true,opacity:.95,depthWrite:false,blending:T.AdditiveBlending})); gl.add(pts);
+  A.on(t=>{gl.rotation.y=t*.2; rings.forEach((r,k)=>{const e=A.ease(t,.3+k*.4,1.2); r.scale.setScalar(.001+e); r.rotation.y=t*(.2+k*.07);}); geo.setDrawRange(0,Math.floor(D.length*A.ease(t,1,4)));});
+  return A.go();};
+
+/* احدی از اولاد بشر نخواهد ماند: people all over the globe */
+S.allpeople=el=>{const A=stage(el,{cam:[0,2.6,10],look:[0,2.2,0]}),{T,sc,M,C}=A;
+  const gl=L4.globe(A,1.6); gl.position.y=2.2; sc.add(gl);
+  const up=new T.Vector3(0,1,0), mt=L2.skin(T,C,.12), ps=L4.fib(110).map(d=>{const p=L3.pawn(A,mt); p.position.copy(d).multiplyScalar(1.6); p.quaternion.setFromUnitVectors(up,d); gl.add(p); return p;});
+  const halo=new T.Mesh(new T.SphereGeometry(2.25,40,30),M.glow(C.gold,.05)); halo.position.y=2.2; sc.add(halo);
+  A.on(t=>{gl.rotation.y=t*.25; gl.rotation.x=Math.sin(t*.2)*.2; ps.forEach((p,k)=>p.scale.setScalar(.001+.42*A.ease(t,.2+k*.02,.5)));});
+  return A.go();};
+
+/* به این وسعت نظر ... انحراف بورزد: paths lead into a wide circle of light; one walker turns away from it */
+S.deviate=el=>{const A=stage(el,{cam:[0,6.8,12],look:[0,.3,-.6]}),{T,sc,M,C}=A;
+  const ctr=new T.Vector3(0,.05,-2.2);
+  const disc=new T.Mesh(new T.CircleGeometry(2,64),M.glow(C.gold,.25)); disc.rotation.x=-Math.PI/2; disc.position.copy(ctr); sc.add(disc);
+  const rim=new T.Mesh(new T.TorusGeometry(2,.04,8,96),M.gold); rim.rotation.x=-Math.PI/2; rim.position.copy(ctr); sc.add(rim);
+  const star=A.star(.8,.04,M.gold); star.position.set(0,2.4,-2.2); sc.add(star); const so=A.orb(.2,C.gold,3); so.position.copy(star.position); sc.add(so);
+  const N=8, mt=L2.skin(T,C,.25), paths=[...Array(N)].map((_,k)=>{const a=Math.PI*(.08+.84*k/(N-1)), d=new T.Vector3(Math.cos(a),0,Math.sin(a));
+    const s=ctr.clone().add(d.clone().multiplyScalar(6.5)), e=ctr.clone().add(d.clone().multiplyScalar(2)); const L=L2.line(A,C.gold,.3); L.set(s,e);
+    const p=L3.pawn(A,mt); sc.add(p); return {s,e,p,ph:k/N};});
+  const dm=L2.skin(T,C,.3), dv=L3.pawn(A,dm); sc.add(dv);
+  const ds=new T.Vector3(-.6,.05,4.2), de=ctr.clone().add(new T.Vector3(-.25,0,1.98)), dx=new T.Vector3(-5.5,.05,.6);
+  L2.line(A,C.gold,.3).set(ds,de); L2.line(A,VIOLET(),.45).set(de,dx);
+  A.on(t=>{paths.forEach(q=>{const u=L2.ph(t*.1+q.ph,1); q.p.position.lerpVectors(q.s,q.e,Math.min(1,u*1.15)); q.p.scale.setScalar(u>.87?Math.max(.001,1-(u-.87)*7.7):1);});
+    const c=L2.ph(t*.1,1); if(c<.5){dv.position.lerpVectors(ds,de,c/.5); dm.color.copy(C.ink); dm.emissiveIntensity=.2+.4*(c/.5);} else {const u=(c-.5)/.5; dv.position.lerpVectors(de,dx,u); dm.color.copy(C.ink).lerp(C.mut,u); dm.emissiveIntensity=.6*(1-u);}
+    star.rotation.z=t*.25; disc.material.opacity=.22+.05*Math.sin(t*2);});
   return A.go();};
 
 return S;

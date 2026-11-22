@@ -1,6 +1,6 @@
 # برتریت انسان · The Superiority of Man
 
-Lessons One to Three: General Questions — an interactive slide show with 3D scenes, in Dari and English.
+Lessons One to Four — an interactive slide show with 3D scenes, in Dari and English.
 
 **Open it:** https://sultansharifi.github.io/bartariyat-ensan
 
@@ -9,4 +9,4 @@ Lessons One to Three: General Questions — an interactive slide show with 3D sc
 
 Choose the lesson from the menu at the top. Click anywhere or use the arrow keys to advance. Press **F** for full screen.
 
-Direct links: `fa.html#lesson-2`, `fa.html#lesson-3`, `en.html#lesson-3`
+Direct links: `fa.html#lesson-2`, `fa.html#lesson-3`, `fa.html#lesson-4`, `en.html#lesson-4`
